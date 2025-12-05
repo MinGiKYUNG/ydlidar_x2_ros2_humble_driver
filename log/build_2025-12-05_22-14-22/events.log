@@ -1,0 +1,278 @@
+[0.000000] (-) TimerEvent: {}
+[0.000697] (ydlidar_ros2_driver) JobQueued: {'identifier': 'ydlidar_ros2_driver', 'dependencies': OrderedDict()}
+[0.001783] (ydlidar_ros2_driver) JobStarted: {'identifier': 'ydlidar_ros2_driver'}
+[0.019339] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'cmake'}
+[0.021530] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '/home/user/ydlidar_ros2_driver', '-DCMAKE_INSTALL_PREFIX=/home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver'], 'cwd': '/home/user/ydlidar_ros2_driver/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'user'), ('SSH_CLIENT', '192.168.1.197 54512 22'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/bin/helpers/browser.sh'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/user'), ('TERM_PROGRAM_VERSION', '1.104.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a0afe687-94c5-472a-8657-56490e8d0447.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'user'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/bin/remote-cli:/home/user/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'ko_KR.UTF-8'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-952a25b2e9.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/home/user/.antigravity-server/.b31a0ea425328717c6bd1cff12c6755fd3d63a9d-ssh-auth.sock'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/user/ydlidar_ros2_driver/build/ydlidar_ros2_driver'), ('SSH_CONNECTION', '192.168.1.197 54512 192.168.1.6 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.055164] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099189] (-) TimerEvent: {}
+[0.200055] (-) TimerEvent: {}
+[0.301089] (-) TimerEvent: {}
+[0.376618] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.401256] (-) TimerEvent: {}
+[0.402068] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.462097] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.466797] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.479071] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.498926] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.501319] (-) TimerEvent: {}
+[0.525147] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.591234] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.593816] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.601418] (-) TimerEvent: {}
+[0.702134] (-) TimerEvent: {}
+[0.800777] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.802167] (-) TimerEvent: {}
+[0.902849] (-) TimerEvent: {}
+[0.906270] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.967178] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[1.003111] (-) TimerEvent: {}
+[1.006513] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[1.035095] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.103327] (-) TimerEvent: {}
+[1.204378] (-) TimerEvent: {}
+[1.215602] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.251796] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.252481] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/user/ydlidar_ros2_driver/src\n'}
+[1.252685] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.287373] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[1.287765] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[1.292366] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.301775] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.304402] (-) TimerEvent: {}
+[1.307149] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.343134] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.343745] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.348203] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.350912] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.389328] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[1.402812] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Build files have been written to: /home/user/ydlidar_ros2_driver/build/ydlidar_ros2_driver\n'}
+[1.404492] (-) TimerEvent: {}
+[1.434758] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[1.437214] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'build'}
+[1.442622] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/ydlidar_ros2_driver/build/ydlidar_ros2_driver', '--', '-j6', '-l6'], 'cwd': '/home/user/ydlidar_ros2_driver/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'user'), ('SSH_CLIENT', '192.168.1.197 54512 22'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/bin/helpers/browser.sh'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/user'), ('TERM_PROGRAM_VERSION', '1.104.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a0afe687-94c5-472a-8657-56490e8d0447.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'user'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/bin/remote-cli:/home/user/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'ko_KR.UTF-8'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-952a25b2e9.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/home/user/.antigravity-server/.b31a0ea425328717c6bd1cff12c6755fd3d63a9d-ssh-auth.sock'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/user/ydlidar_ros2_driver/build/ydlidar_ros2_driver'), ('SSH_CONNECTION', '192.168.1.197 54512 192.168.1.6 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.504826] (-) TimerEvent: {}
+[1.546685] (ydlidar_ros2_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ydlidar_ros2_driver_client\x1b[0m\n'}
+[1.547443] (ydlidar_ros2_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ydlidar_ros2_driver_node\x1b[0m\n'}
+[1.594667] (ydlidar_ros2_driver) StdoutLine: {'line': b'[ 75%] Built target ydlidar_ros2_driver_client\n'}
+[1.595778] (ydlidar_ros2_driver) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_node.dir/src/ydlidar_ros2_driver_node.cpp.o\x1b[0m\n'}
+[1.604998] (-) TimerEvent: {}
+[1.705996] (-) TimerEvent: {}
+[1.807145] (-) TimerEvent: {}
+[1.908252] (-) TimerEvent: {}
+[2.009383] (-) TimerEvent: {}
+[2.110453] (-) TimerEvent: {}
+[2.211627] (-) TimerEvent: {}
+[2.312847] (-) TimerEvent: {}
+[2.414114] (-) TimerEvent: {}
+[2.515272] (-) TimerEvent: {}
+[2.616423] (-) TimerEvent: {}
+[2.717600] (-) TimerEvent: {}
+[2.818795] (-) TimerEvent: {}
+[2.920025] (-) TimerEvent: {}
+[3.021255] (-) TimerEvent: {}
+[3.122423] (-) TimerEvent: {}
+[3.223659] (-) TimerEvent: {}
+[3.324842] (-) TimerEvent: {}
+[3.426077] (-) TimerEvent: {}
+[3.527266] (-) TimerEvent: {}
+[3.628443] (-) TimerEvent: {}
+[3.729635] (-) TimerEvent: {}
+[3.830851] (-) TimerEvent: {}
+[3.932107] (-) TimerEvent: {}
+[4.033330] (-) TimerEvent: {}
+[4.134506] (-) TimerEvent: {}
+[4.235713] (-) TimerEvent: {}
+[4.336904] (-) TimerEvent: {}
+[4.438149] (-) TimerEvent: {}
+[4.539330] (-) TimerEvent: {}
+[4.640478] (-) TimerEvent: {}
+[4.741694] (-) TimerEvent: {}
+[4.842829] (-) TimerEvent: {}
+[4.943980] (-) TimerEvent: {}
+[5.045290] (-) TimerEvent: {}
+[5.147445] (-) TimerEvent: {}
+[5.249670] (-) TimerEvent: {}
+[5.350861] (-) TimerEvent: {}
+[5.452050] (-) TimerEvent: {}
+[5.553257] (-) TimerEvent: {}
+[5.654398] (-) TimerEvent: {}
+[5.755507] (-) TimerEvent: {}
+[5.856519] (-) TimerEvent: {}
+[5.957684] (-) TimerEvent: {}
+[6.058824] (-) TimerEvent: {}
+[6.159958] (-) TimerEvent: {}
+[6.261140] (-) TimerEvent: {}
+[6.362269] (-) TimerEvent: {}
+[6.463437] (-) TimerEvent: {}
+[6.565085] (-) TimerEvent: {}
+[6.666321] (-) TimerEvent: {}
+[6.767618] (-) TimerEvent: {}
+[6.868900] (-) TimerEvent: {}
+[6.970243] (-) TimerEvent: {}
+[7.071523] (-) TimerEvent: {}
+[7.172800] (-) TimerEvent: {}
+[7.274057] (-) TimerEvent: {}
+[7.375271] (-) TimerEvent: {}
+[7.476471] (-) TimerEvent: {}
+[7.577750] (-) TimerEvent: {}
+[7.679055] (-) TimerEvent: {}
+[7.780290] (-) TimerEvent: {}
+[7.881583] (-) TimerEvent: {}
+[7.982820] (-) TimerEvent: {}
+[8.084082] (-) TimerEvent: {}
+[8.185381] (-) TimerEvent: {}
+[8.286646] (-) TimerEvent: {}
+[8.387911] (-) TimerEvent: {}
+[8.489232] (-) TimerEvent: {}
+[8.519786] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[8.520827] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:189:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Krequest_header\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.521251] (ydlidar_ros2_driver) StderrLine: {'line': b'  189 | &laser](\x1b[01;35m\x1b[Kconst std::shared_ptr<rmw_request_id_t> request_header\x1b[m\x1b[K,\n'}
+[8.521558] (ydlidar_ros2_driver) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.521870] (ydlidar_ros2_driver) StderrLine: {'line': b'\n'}
+[8.522131] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:190:56:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kreq\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.522394] (ydlidar_ros2_driver) StderrLine: {'line': b'  190 |   \x1b[01;35m\x1b[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> req\x1b[m\x1b[K,\n'}
+[8.522639] (ydlidar_ros2_driver) StderrLine: {'line': b'      |   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[8.522875] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:191:51:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kresponse\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.523124] (ydlidar_ros2_driver) StderrLine: {'line': b'  191 | \x1b[01;35m\x1b[Kstd::shared_ptr<std_srvs::srv::Empty::Response> response\x1b[m\x1b[K) -> bool\n'}
+[8.523359] (ydlidar_ros2_driver) StderrLine: {'line': b'      | \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~\x1b[m\x1b[K\n'}
+[8.523588] (ydlidar_ros2_driver) StderrLine: {'line': b'\n'}
+[8.568754] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[8.569774] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:199:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Krequest_header\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.570194] (ydlidar_ros2_driver) StderrLine: {'line': b'  199 | &laser](\x1b[01;35m\x1b[Kconst std::shared_ptr<rmw_request_id_t> request_header\x1b[m\x1b[K,\n'}
+[8.570481] (ydlidar_ros2_driver) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.570746] (ydlidar_ros2_driver) StderrLine: {'line': b'\n'}
+[8.571003] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:200:56:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kreq\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.571450] (ydlidar_ros2_driver) StderrLine: {'line': b'  200 |   \x1b[01;35m\x1b[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> req\x1b[m\x1b[K,\n'}
+[8.571726] (ydlidar_ros2_driver) StderrLine: {'line': b'      |   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[8.571975] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:201:51:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kresponse\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.572229] (ydlidar_ros2_driver) StderrLine: {'line': b'  201 | \x1b[01;35m\x1b[Kstd::shared_ptr<std_srvs::srv::Empty::Response> response\x1b[m\x1b[K) -> bool\n'}
+[8.572467] (ydlidar_ros2_driver) StderrLine: {'line': b'      | \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~\x1b[m\x1b[K\n'}
+[8.572700] (ydlidar_ros2_driver) StderrLine: {'line': b'\n'}
+[8.581803] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.582633] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:234:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kp\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.582932] (ydlidar_ros2_driver) StderrLine: {'line': b'  234 |         const auto& \x1b[01;35m\x1b[Kp\x1b[m\x1b[K = scan.points.at(i);\n'}
+[8.583183] (ydlidar_ros2_driver) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[8.589527] (-) TimerEvent: {}
+[8.691799] (-) TimerEvent: {}
+[8.794989] (-) TimerEvent: {}
+[8.896186] (-) TimerEvent: {}
+[8.997492] (-) TimerEvent: {}
+[9.098673] (-) TimerEvent: {}
+[9.199962] (-) TimerEvent: {}
+[9.301302] (-) TimerEvent: {}
+[9.402545] (-) TimerEvent: {}
+[9.503795] (-) TimerEvent: {}
+[9.604952] (-) TimerEvent: {}
+[9.706229] (-) TimerEvent: {}
+[9.807428] (-) TimerEvent: {}
+[9.908713] (-) TimerEvent: {}
+[10.010034] (-) TimerEvent: {}
+[10.111303] (-) TimerEvent: {}
+[10.212560] (-) TimerEvent: {}
+[10.313841] (-) TimerEvent: {}
+[10.415079] (-) TimerEvent: {}
+[10.516433] (-) TimerEvent: {}
+[10.617736] (-) TimerEvent: {}
+[10.718991] (-) TimerEvent: {}
+[10.820248] (-) TimerEvent: {}
+[10.921560] (-) TimerEvent: {}
+[11.022843] (-) TimerEvent: {}
+[11.124103] (-) TimerEvent: {}
+[11.225417] (-) TimerEvent: {}
+[11.326686] (-) TimerEvent: {}
+[11.427934] (-) TimerEvent: {}
+[11.529265] (-) TimerEvent: {}
+[11.630527] (-) TimerEvent: {}
+[11.731831] (-) TimerEvent: {}
+[11.833153] (-) TimerEvent: {}
+[11.934436] (-) TimerEvent: {}
+[12.035662] (-) TimerEvent: {}
+[12.136872] (-) TimerEvent: {}
+[12.238147] (-) TimerEvent: {}
+[12.339337] (-) TimerEvent: {}
+[12.440475] (-) TimerEvent: {}
+[12.541730] (-) TimerEvent: {}
+[12.642845] (-) TimerEvent: {}
+[12.744051] (-) TimerEvent: {}
+[12.845300] (-) TimerEvent: {}
+[12.946511] (-) TimerEvent: {}
+[13.047723] (-) TimerEvent: {}
+[13.148916] (-) TimerEvent: {}
+[13.250152] (-) TimerEvent: {}
+[13.351326] (-) TimerEvent: {}
+[13.452550] (-) TimerEvent: {}
+[13.553788] (-) TimerEvent: {}
+[13.655006] (-) TimerEvent: {}
+[14.429425] (-) TimerEvent: {}
+[14.530648] (-) TimerEvent: {}
+[14.631792] (-) TimerEvent: {}
+[14.732991] (-) TimerEvent: {}
+[14.834222] (-) TimerEvent: {}
+[14.935302] (-) TimerEvent: {}
+[15.036388] (-) TimerEvent: {}
+[15.137451] (-) TimerEvent: {}
+[15.238561] (-) TimerEvent: {}
+[15.339714] (-) TimerEvent: {}
+[15.440891] (-) TimerEvent: {}
+[15.507528] (ydlidar_ros2_driver) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ydlidar_ros2_driver_node\x1b[0m\n'}
+[15.541204] (-) TimerEvent: {}
+[15.642327] (-) TimerEvent: {}
+[15.743573] (-) TimerEvent: {}
+[15.844755] (-) TimerEvent: {}
+[15.945912] (-) TimerEvent: {}
+[16.047062] (-) TimerEvent: {}
+[16.148197] (-) TimerEvent: {}
+[16.249402] (-) TimerEvent: {}
+[16.318980] (ydlidar_ros2_driver) StdoutLine: {'line': b'[100%] Built target ydlidar_ros2_driver_node\n'}
+[16.349820] (-) TimerEvent: {}
+[16.352563] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[16.355467] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'install'}
+[16.379062] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/user/ydlidar_ros2_driver/build/ydlidar_ros2_driver'], 'cwd': '/home/user/ydlidar_ros2_driver/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'user'), ('SSH_CLIENT', '192.168.1.197 54512 22'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/bin/helpers/browser.sh'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/user'), ('TERM_PROGRAM_VERSION', '1.104.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a0afe687-94c5-472a-8657-56490e8d0447.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'user'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/user/.antigravity-server/bin/b31a0ea425328717c6bd1cff12c6755fd3d63a9d/bin/remote-cli:/home/user/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'ko_KR.UTF-8'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-952a25b2e9.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/home/user/.antigravity-server/.b31a0ea425328717c6bd1cff12c6755fd3d63a9d-ssh-auth.sock'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/user/ydlidar_ros2_driver/build/ydlidar_ros2_driver'), ('SSH_CONNECTION', '192.168.1.197 54512 192.168.1.6 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[16.400766] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[16.401753] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[16.402542] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node\n'}
+[16.424127] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client\n'}
+[16.449040] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py\n'}
+[16.449959] (-) TimerEvent: {}
+[16.474149] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py\n'}
+[16.507730] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py\n'}
+[16.531817] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G1.yaml\n'}
+[16.550244] (-) TimerEvent: {}
+[16.553769] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G2.yaml\n'}
+[16.577758] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G6.yaml\n'}
+[16.601706] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS2.yaml\n'}
+[16.623583] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TEA.yaml\n'}
+[16.645752] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TG.yaml\n'}
+[16.650345] (-) TimerEvent: {}
+[16.668845] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TminiPro.yaml\n'}
+[16.694898] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X2.yaml\n'}
+[16.718100] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4-Pro.yaml\n'}
+[16.740563] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4.yaml\n'}
+[16.750550] (-) TimerEvent: {}
+[16.766227] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml\n'}
+[16.788157] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar_origianl.yaml\n'}
+[16.811351] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh\n'}
+[16.836289] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz\n'}
+[16.850775] (-) TimerEvent: {}
+[16.860091] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver\n'}
+[16.882232] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver\n'}
+[16.904118] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh\n'}
+[16.928677] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv\n'}
+[16.951270] (-) TimerEvent: {}
+[16.953035] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh\n'}
+[16.978510] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv\n'}
+[17.002156] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash\n'}
+[17.027348] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh\n'}
+[17.049554] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh\n'}
+[17.051310] (-) TimerEvent: {}
+[17.073736] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv\n'}
+[17.095247] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv\n'}
+[17.117821] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver\n'}
+[17.142730] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake\n'}
+[17.151491] (-) TimerEvent: {}
+[17.167308] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake\n'}
+[17.189929] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/user/ydlidar_ros2_driver/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml\n'}
+[17.221224] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[17.251971] (-) TimerEvent: {}
+[17.296769] (ydlidar_ros2_driver) JobEnded: {'identifier': 'ydlidar_ros2_driver', 'rc': 0}
+[17.299583] (-) EventReactorShutdown: {}
